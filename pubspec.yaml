@@ -1,0 +1,63 @@
+name: spotify
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  video_player: ^2.5.1
+  image_picker: ^1.1.2
+  google_fonts: ^6.2.0
+  responsive_sizer: ^3.3.0
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/background.jpg
+    - assets/logo.jpg
+    - assets/home.mp4
+    - assets/phimpho.jpg
+    - assets/duy1.jpg
+    - assets/duy2.jpg
+    - assets/duy3.jpg
+    - assets/duy4.jpg
+    - assets/duy5.jpg
+    - assets/duy6.jpg
+    - assets/duy7.jpg
+    - assets/duy8.jpg
+    - assets/duy9.jpg
+    - assets/duy10.jpg
+    - assets/phu1.jpg
+    - assets/phu2.jpg
+    - assets/phu3.jpg
+    - assets/phu4.jpg
+    - assets/phu5.jpg
+    - assets/phu6.jpg
+    - assets/phu7.jpg
+    - assets/phu8.jpg
+    - assets/phu9.jpg
+    - assets/phu10.jpg
+    # - assets/fonts/
+
+
+  # fonts:
+  #   - family: NotoSans
+  #     fonts:
+  #       - asset: assets/fonts/NotoSans-Regular.ttf
+  #       - asset: assets/fonts/NotoSans-Bold.ttf
+  #         weight: 700
