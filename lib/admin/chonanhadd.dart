@@ -23,6 +23,7 @@ class PosterPicker extends StatelessWidget {
           boxShadow: [
             if (imageBytes != null)
               BoxShadow(
+                // ignore: deprecated_member_use
                 color: Colors.redAccent.withOpacity(0.3),
                 blurRadius: 15,
                 offset: const Offset(0, 8),

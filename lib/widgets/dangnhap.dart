@@ -7,19 +7,19 @@ class AuthForm extends StatefulWidget {
   const AuthForm({super.key, required this.isLogin, required this.onToggle});
 
   @override
-  State<AuthForm> createState() => _AuthFormState();
+  State<AuthForm> createState() => AuthFormState();
 }
 
-class _AuthFormState extends State<AuthForm> {
-  final _formKey = GlobalKey<FormState>();
+class AuthFormState extends State<AuthForm> {
+  final formKey = GlobalKey<FormState>();
 
   String email = '';
   String password = '';
   String confirmPassword = '';
 
   void submit() {
-    if (_formKey.currentState!.validate()) {
-      _formKey.currentState!.save();
+    if (formKey.currentState!.validate()) {
+      formKey.currentState!.save();
       ScaffoldMessenger.of(context).showSnackBar(
         SnackBar(
           content: Text(widget.isLogin
@@ -42,7 +42,7 @@ class _AuthFormState extends State<AuthForm> {
     final title = widget.isLogin ? 'Đăng nhập' : 'Đăng ký';
 
     return Form(
-      key: _formKey,
+      key: formKey,
       child: Column(
         mainAxisSize: MainAxisSize.min,
         children: [

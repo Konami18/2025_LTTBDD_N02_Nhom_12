@@ -18,7 +18,7 @@ class Home extends StatelessWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            const HeroSection(),
+            const videotrangchu(),
             Container(
               width: double.infinity,
               color: Colors.grey.shade900,

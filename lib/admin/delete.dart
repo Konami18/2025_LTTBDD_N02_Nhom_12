@@ -33,7 +33,7 @@ class _DeleteMovieState extends State<DeleteMovie> {
             )
           : ListView.separated(
               itemCount: movies.length,
-              separatorBuilder: (_, __) =>
+              separatorBuilder: (_, _) =>
                   const Divider(color: Colors.white24),
               itemBuilder: (context, index) {
                 final movie = movies[index];
@@ -67,7 +67,7 @@ class _DeleteMovieState extends State<DeleteMovie> {
                   trailing: IconButton(
                     icon:
                         const Icon(Icons.delete_forever, color: Colors.red),
-                    onPressed: () => _confirmDelete(context, movie),
+                    onPressed: () => confirmDelete(context, movie),
                   ),
                 );
               },
@@ -79,7 +79,7 @@ class _DeleteMovieState extends State<DeleteMovie> {
 
 
 
-  void _confirmDelete(BuildContext context, Movie movie) {
+  void confirmDelete(BuildContext context, Movie movie) {
     showDialog(
       context: context,
       builder: (context) {

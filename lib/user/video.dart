@@ -1,14 +1,16 @@
 import 'package:flutter/material.dart';
 import 'package:video_player/video_player.dart';
 
-class HeroSection extends StatefulWidget {
-  const HeroSection({super.key});
+// ignore: camel_case_types
+class videotrangchu extends StatefulWidget {
+  const videotrangchu({super.key});
 
   @override
-  State<HeroSection> createState() => _HeroSectionState();
+  State<videotrangchu> createState() => videotrangchuState();
 }
 
-class _HeroSectionState extends State<HeroSection> {
+// ignore: camel_case_types
+class videotrangchuState extends State<videotrangchu> {
   late VideoPlayerController controller;
 
   @override

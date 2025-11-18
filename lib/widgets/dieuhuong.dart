@@ -88,7 +88,7 @@ class NavBar extends StatelessWidget implements PreferredSizeWidget {
             ),
           ),
         ),
-        isLoggedIn ? _userMenu(context) : _loginButton(context),
+        isLoggedIn ? userMenu(context) : loginButton(context),
         const SizedBox(width: 20),
       ],
     );
@@ -137,7 +137,7 @@ class NavBar extends StatelessWidget implements PreferredSizeWidget {
     );
   }
 
-  Widget _loginButton(BuildContext context) {
+  Widget loginButton(BuildContext context) {
     return TextButton(
       onPressed: () => Navigator.pushNamed(context, '/'),
       child: const Text(
@@ -147,7 +147,7 @@ class NavBar extends StatelessWidget implements PreferredSizeWidget {
     );
   }
 
-  Widget _userMenu(BuildContext context) {
+  Widget userMenu(BuildContext context) {
     return Row(
       children: [
         const SizedBox(width: 10),

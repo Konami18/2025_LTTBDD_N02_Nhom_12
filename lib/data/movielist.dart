@@ -1,14 +1,17 @@
 import 'package:flutter/material.dart';
 import '../data/movie.dart';
 import '../models/cautrucphim.dart'; 
+
+
+
 class MovieListPage extends StatefulWidget {
   const MovieListPage({super.key});
 
   @override
-  State<MovieListPage> createState() => _MovieListPageState();
+  State<MovieListPage> createState() => MovieListPageState();
 }
 
-class _MovieListPageState extends State<MovieListPage> {
+class MovieListPageState extends State<MovieListPage> {
   String selectedGenre = 'Tất cả';
   List<String> genres = [];
 

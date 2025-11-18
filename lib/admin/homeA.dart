@@ -1,3 +1,4 @@
+// ignore: file_names
 import 'dart:convert';
 import 'package:flutter/material.dart';
 import '../data/movie.dart';
@@ -8,10 +9,10 @@ class AdminHome extends StatefulWidget {
   const AdminHome({super.key});
 
   @override
-  State<AdminHome> createState() => _AdminHomeState();
+  State<AdminHome> createState() => AdminHomeState();
 }
 
-class _AdminHomeState extends State<AdminHome> {
+class AdminHomeState extends State<AdminHome> {
   final List<Movie> allMovies = movies; 
   @override
   Widget build(BuildContext context) {
@@ -136,6 +137,7 @@ class _AdminHomeState extends State<AdminHome> {
                               begin: Alignment.bottomCenter,
                               end: Alignment.topCenter,
                               colors: [
+                                // ignore: deprecated_member_use
                                 Colors.black.withOpacity(0.7),
                                 Colors.transparent,
                               ],

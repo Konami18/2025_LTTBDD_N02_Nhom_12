@@ -6,10 +6,10 @@ class SavedPage extends StatefulWidget {
   const SavedPage({super.key});
 
   @override
-  State<SavedPage> createState() => _SavedPageState();
+  State<SavedPage> createState() => SavedPageState();
 }
 
-class _SavedPageState extends State<SavedPage> {
+class SavedPageState extends State<SavedPage> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
