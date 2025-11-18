@@ -6,14 +6,14 @@ class LoginScreen extends StatefulWidget {
   const LoginScreen({super.key});
 
   @override
-  State<LoginScreen> createState() => _LoginScreenState();
+  State<LoginScreen> createState() => LoginScreenState();
 }
 
-class _LoginScreenState extends State<LoginScreen> {
+class LoginScreenState extends State<LoginScreen> {
   final emailController = TextEditingController();
   final passwordController = TextEditingController();
   bool rememberMe = false;
-  final AuthService _authService = AuthService();
+  final AuthService authService = AuthService();
 
   @override
   void dispose() {
@@ -136,7 +136,7 @@ class _LoginScreenState extends State<LoginScreen> {
                             builder: (_) => const Center(child: CircularProgressIndicator()),
                           );
 
-                          final user = await _authService.login(email, pass);
+                          final user = await authService.login(email, pass);
                           // ignore: use_build_context_synchronously
                           Navigator.of(context).pop(); 
 

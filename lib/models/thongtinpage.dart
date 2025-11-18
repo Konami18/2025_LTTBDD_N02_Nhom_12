@@ -34,7 +34,7 @@ class AboutPage extends StatelessWidget {
               crossAxisAlignment: CrossAxisAlignment.center,
               children: [
                 Text(
-                  "NHÓM 5 - DỰ ÁN NIXFLET",
+                  "NHÓM 12 - DỰ ÁN NIXFLET",
                   style: GoogleFonts.bebasNeue(
                     fontSize: 24.sp,
                     color: Colors.redAccent,
@@ -48,7 +48,7 @@ class AboutPage extends StatelessWidget {
                 _teamCard(),
                 SizedBox(height: 4.h),
                 Text(
-                  "© 2025 Nhóm 5 - Trường Đại học XYZ",
+                  "© 2025 Nhóm 12 - Trường Đại học Phenikaa",
                   style: TextStyle(
                     color: Colors.grey[500],
                     fontSize: 15.sp,

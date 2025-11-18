@@ -6,10 +6,10 @@ class DeleteMovie extends StatefulWidget {
   const DeleteMovie({super.key});
 
   @override
-  State<DeleteMovie> createState() => _DeleteMovieState();
+  State<DeleteMovie> createState() => DeleteMovieState();
 }
 
-class _DeleteMovieState extends State<DeleteMovie> {
+class DeleteMovieState extends State<DeleteMovie> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
