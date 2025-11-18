@@ -12,8 +12,7 @@ class AdminHome extends StatefulWidget {
 }
 
 class _AdminHomeState extends State<AdminHome> {
-  final List<Movie> allMovies = movies; // Dữ liệu mẫu tạm thời
-
+  final List<Movie> allMovies = movies; 
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -37,7 +36,7 @@ class _AdminHomeState extends State<AdminHome> {
           ],
         ),
         actions: [
-          // Nút thêm phim
+      
           Tooltip(
             message: 'Thêm phim mới',
             child: IconButton(
@@ -52,7 +51,7 @@ class _AdminHomeState extends State<AdminHome> {
             ),
           ),
 
-          // Nút xóa phim
+        
           Tooltip(
             message: 'Xoá phim',
             child: IconButton(
@@ -67,7 +66,7 @@ class _AdminHomeState extends State<AdminHome> {
             ),
           ),
 
-          // Ảnh admin
+       
           Padding(
             padding: const EdgeInsets.symmetric(horizontal: 12),
             child: CircleAvatar(
@@ -77,7 +76,7 @@ class _AdminHomeState extends State<AdminHome> {
             ),
           ),
 
-          // Đăng xuất
+        
           Tooltip(
             message: 'Đăng xuất',
             child: IconButton(
@@ -102,10 +101,10 @@ class _AdminHomeState extends State<AdminHome> {
             : GridView.builder(
                 itemCount: allMovies.length,
                 gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
-                  crossAxisCount: 5, // 5 phim mỗi hàng
+                  crossAxisCount: 5, 
                   crossAxisSpacing: 10,
                   mainAxisSpacing: 10,
-                  childAspectRatio: 0.7, // tỉ lệ khung
+                  childAspectRatio: 0.7, 
                 ),
                 itemBuilder: (context, index) {
                   final movie = allMovies[index];

@@ -19,7 +19,7 @@ class MovieDetailPage extends StatelessWidget {
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             
-            // Ảnh phim
+           
             movie.buildPoster(
               width: double.infinity,
               height: 400,
@@ -33,7 +33,7 @@ class MovieDetailPage extends StatelessWidget {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  // Tiêu đề
+                  
                   Text(
                     movie.title,
                     style: const TextStyle(
@@ -45,7 +45,7 @@ class MovieDetailPage extends StatelessWidget {
 
                   const SizedBox(height: 8),
 
-                  // Thông tin ngắn
+                 
                   Text(
                     "${movie.year} • ${movie.genre} • ${movie.duration}",
                     style: const TextStyle(
@@ -56,7 +56,7 @@ class MovieDetailPage extends StatelessWidget {
 
                   const SizedBox(height: 20),
 
-                  // Mô tả
+                  
                   Text(
                     movie.description,
                     style: const TextStyle(
@@ -67,10 +67,10 @@ class MovieDetailPage extends StatelessWidget {
 
                   const SizedBox(height: 30),
 
-                  // Hai nút: Phát ngay + Lưu
+                 
                   Row(
                     children: [
-                      // Nút "Phát ngay"
+                     
                       Expanded(
                         child: SizedBox(
                           height: 50,
@@ -82,7 +82,7 @@ class MovieDetailPage extends StatelessWidget {
                               ),
                             ),
                             onPressed: () {
-                              // xử lý phát phim
+                              
                             },
                             icon: const Icon(Icons.play_arrow),
                             label: const Text(
@@ -95,7 +95,7 @@ class MovieDetailPage extends StatelessWidget {
 
                       const SizedBox(width: 10),
 
-                      // Nút "Lưu"
+                      // nutluu
                       Expanded(
                         child: SizedBox(
                           height: 50,

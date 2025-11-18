@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import '../service/taikhoan.dart'; // Service xử lý đăng nhập
-import '../widgets/dieuhuong.dart'; // Thanh điều hướng
+import '../service/taikhoan.dart'; 
+import '../widgets/dieuhuong.dart'; 
 
 class LoginScreen extends StatefulWidget {
   const LoginScreen({super.key});
@@ -17,7 +17,7 @@ class _LoginScreenState extends State<LoginScreen> {
 
   @override
   void dispose() {
-    // Dọn bộ nhớ khi rời màn hình
+    
     emailController.dispose();
     passwordController.dispose();
     super.dispose();
@@ -28,7 +28,7 @@ class _LoginScreenState extends State<LoginScreen> {
     return Scaffold(
       body: Stack(
         children: [
-          // Nền mờ
+        
           Container(
             decoration: const BoxDecoration(
               image: DecorationImage(
@@ -36,10 +36,10 @@ class _LoginScreenState extends State<LoginScreen> {
                 fit: BoxFit.cover,
               ),
             ),
+            // ignore: deprecated_member_use
             child: Container(color: Colors.black.withOpacity(0.6)),
           ),
 
-          // Nội dung chính
           Center(
             child: SingleChildScrollView(
               padding: const EdgeInsets.symmetric(horizontal: 32, vertical: 24),
@@ -47,6 +47,7 @@ class _LoginScreenState extends State<LoginScreen> {
                 width: 400,
                 padding: const EdgeInsets.all(30),
                 decoration: BoxDecoration(
+                  // ignore: deprecated_member_use
                   color: Colors.black.withOpacity(0.75),
                   borderRadius: BorderRadius.circular(8),
                 ),
@@ -63,7 +64,6 @@ class _LoginScreenState extends State<LoginScreen> {
                     ),
                     const SizedBox(height: 24),
 
-                    // Email
                     TextField(
                       controller: emailController,
                       style: const TextStyle(color: Colors.white),
@@ -80,7 +80,7 @@ class _LoginScreenState extends State<LoginScreen> {
                     ),
                     const SizedBox(height: 16),
 
-                    // Mật khẩu
+                    
                     TextField(
                       controller: passwordController,
                       obscureText: true,
@@ -98,19 +98,19 @@ class _LoginScreenState extends State<LoginScreen> {
                     ),
                     const SizedBox(height: 24),
 
-                    // Nút đăng nhập
+                  
                     SizedBox(
                       width: double.infinity,
                       height: 48,
                       child: ElevatedButton(
                         style: ButtonStyle(
-                          backgroundColor: MaterialStateProperty.resolveWith<Color>(
-                            (states) => states.contains(MaterialState.hovered)
+                          backgroundColor: WidgetStateProperty.resolveWith<Color>(
+                            (states) => states.contains(WidgetState.hovered)
                                 ? Colors.redAccent.shade100
                                 : Colors.redAccent,
                           ),
-                          foregroundColor: MaterialStateProperty.all(Colors.white),
-                          shape: MaterialStateProperty.all(
+                          foregroundColor: WidgetStateProperty.all(Colors.white),
+                          shape: WidgetStateProperty.all(
                             RoundedRectangleBorder(
                               borderRadius: BorderRadius.circular(6),
                             ),
@@ -137,9 +137,11 @@ class _LoginScreenState extends State<LoginScreen> {
                           );
 
                           final user = await _authService.login(email, pass);
-                          Navigator.of(context).pop(); // đóng loading
+                          // ignore: use_build_context_synchronously
+                          Navigator.of(context).pop(); 
 
                           if (user != null) {
+                            // ignore: use_build_context_synchronously
                             ScaffoldMessenger.of(context).showSnackBar(
                               SnackBar(
                                 content: Text('Xin chào ${user.name}, đăng nhập thành công!'),
@@ -149,12 +151,14 @@ class _LoginScreenState extends State<LoginScreen> {
 
                             NavBar.isLoggedIn = true;
 
-                            // Điều hướng
+                        
                             Navigator.pushReplacementNamed(
+                              // ignore: use_build_context_synchronously
                               context,
                               user.role == 'admin' ? '/admin' : '/home',
                             );
                           } else {
+                            // ignore: use_build_context_synchronously
                             ScaffoldMessenger.of(context).showSnackBar(
                               const SnackBar(
                                 content: Text('Đăng nhập thất bại. Kiểm tra lại tài khoản!'),
@@ -168,7 +172,7 @@ class _LoginScreenState extends State<LoginScreen> {
                     ),
                     const SizedBox(height: 16),
 
-                    // Ghi nhớ + quên mật khẩu
+                   
                     Row(
                       mainAxisAlignment: MainAxisAlignment.spaceBetween,
                       children: [
@@ -184,7 +188,6 @@ class _LoginScreenState extends State<LoginScreen> {
                         ),
                         TextButton(
                           onPressed: () {
-                            // thêm xử lý quên mật khẩu (nếu có)
                           },
                           child: const Text('Bạn quên mật khẩu?', style: TextStyle(color: Colors.grey)),
                         ),
@@ -192,7 +195,7 @@ class _LoginScreenState extends State<LoginScreen> {
                     ),
                     const SizedBox(height: 16),
 
-                    // Đăng ký
+                    
                     Row(
                       mainAxisAlignment: MainAxisAlignment.center,
                       children: [
@@ -200,7 +203,7 @@ class _LoginScreenState extends State<LoginScreen> {
                             style: TextStyle(color: Colors.grey)),
                         GestureDetector(
                           onTap: () {
-                            //  điều hướng sang màn hình đăng ký
+                            
                           },
                           child: const Text(
                             'Đăng ký ngay.',

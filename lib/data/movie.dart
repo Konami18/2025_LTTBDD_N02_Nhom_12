@@ -19,12 +19,11 @@ class Movie {
     this.duration = 'Không rõ',
   });
 
-  // ✅ đặt bên trong class
+
   bool get isBase64 {
-    return posterUrl.length > 100; // hoặc kiểm tra prefix base64
+    return posterUrl.length > 100; 
   }
 
-  // ✅ đặt bên trong class
   Widget buildPoster({
     double? width,
     double? height,
@@ -238,22 +237,22 @@ final List<Movie> moviesSuggest = [
 
 // Hàng 3
 final List<Movie> moviesTrending = [
-  Movie(title: 'Wednesday', posterUrl: 'assets/phimpho.jpg'),
-  Movie(title: 'Squid Game', posterUrl: 'assets/phimpho.jpg'),
-  Movie(title: 'The Glory', posterUrl: 'assets/phimpho.jpg'),
+  Movie(title: 'Wednesday', posterUrl: 'assets/duy1.jpg'),
+  Movie(title: 'Squid Game', posterUrl: 'assets/duy2.jpg'),
+  Movie(title: 'The Glory', posterUrl: 'assets/duy3.jpg'),
   Movie(
     title: 'All of Us Are Dead',
-    posterUrl: 'assets/phimpho.jpg',
+    posterUrl: 'assets/duy4.jpg',
   ),
-  Movie(title: 'Sweet Home', posterUrl: 'assets/phimpho.jpg'),
-  Movie(title: 'duy', posterUrl: 'assets/phimpho.jpg'),
+  Movie(title: 'Sweet Home', posterUrl: 'assets/duy5.jpg'),
+  Movie(title: 'duy', posterUrl: 'assets/duy6.jpg'),
   Movie(
     title: 'Extraordinary Attorney Woo',
-    posterUrl: 'assets/phimpho.jpg',
+    posterUrl: 'assets/duy7.jpg',
   ),
-  Movie(title: 'Kingdom', posterUrl: 'assets/phimpho.jpg'),
-  Movie(title: 'Hellbound', posterUrl: 'assets/phimpho.jpg'),
-  Movie(title: 'My Name', posterUrl: 'assets/phimpho.jpg'),
+  Movie(title: 'Kingdom', posterUrl: 'assets/duy8.jpg'),
+  Movie(title: 'Hellbound', posterUrl: 'assets/duy9.jpg'),
+  Movie(title: 'My Name', posterUrl: 'assets/duy10.jpg'),
 ];
 
 // Hàng 4
@@ -262,23 +261,23 @@ final List<Movie> moviesKorea = [
     title: 'Crash Landing on You',
     posterUrl: 'assets/phimpho.jpg',
   ),
-  Movie(title: 'Itaewon Class', posterUrl: 'assets/phimpho.jpg'),
+  Movie(title: 'Itaewon Class', posterUrl: 'assets/phu4.jpg'),
   Movie(
     title: 'Hotel Del Luna',
-    posterUrl: 'assets/phimpho.jpg',
+    posterUrl: 'assets/phu9.jpg',
   ),
-  Movie(title: 'Inception', posterUrl: 'assets/phimpho.jpg'),
-  Movie(title: 'trung', posterUrl: 'assets/phimpho.jpg'),
-  Movie(title: 'Start-Up', posterUrl: 'assets/phimpho.jpg'),
-  Movie(title: 'Goblin', posterUrl: 'assets/phimpho.jpg'),
+  Movie(title: 'Inception', posterUrl: 'assets/duy3.jpg'),
+  Movie(title: 'trung', posterUrl: 'assets/phu10.jpg'),
+  Movie(title: 'Start-Up', posterUrl: 'assets/phu5.jpg'),
+  Movie(title: 'Goblin', posterUrl: 'assets/phu2.jpg'),
   Movie(
     title: 'My Love From the Star',
-    posterUrl: 'assets/phimpho.jpg',
+    posterUrl: 'assets/phu10.jpg',
   ),
-  Movie(title: 'Reply 1988', posterUrl: 'assets/phimpho.jpg'),
+  Movie(title: 'Reply 1988', posterUrl: 'assets/duy5.jpg'),
   Movie(
     title: 'Hometown Cha-Cha-Cha',
-    posterUrl: 'assets/phimpho.jpg',
+    posterUrl: 'assets/phu8.jpg',
   ),
 ];
 

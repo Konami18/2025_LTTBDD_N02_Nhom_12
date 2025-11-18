@@ -4,7 +4,7 @@ import '../data/movie.dart';
 class HeroBanner extends StatelessWidget {
   final Movie movie;
 
-  const HeroBanner({Key? key, required this.movie}) : super(key: key);
+  const HeroBanner({super.key, required this.movie});
 
   @override
   Widget build(BuildContext context) {
@@ -12,7 +12,7 @@ class HeroBanner extends StatelessWidget {
 
     return Container(
       width: double.infinity,
-      height: size.height * 0.5, // đơn giản hơn
+      height: size.height * 0.5, 
       decoration: BoxDecoration(
         image: DecorationImage(
           image: AssetImage(movie.posterUrl),
@@ -26,6 +26,7 @@ class HeroBanner extends StatelessWidget {
             begin: Alignment.bottomCenter,
             end: Alignment.topCenter,
             colors: [
+              // ignore: deprecated_member_use
               Colors.black.withOpacity(0.7),
               Colors.transparent,
             ],

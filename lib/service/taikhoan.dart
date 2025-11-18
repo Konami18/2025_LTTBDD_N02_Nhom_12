@@ -1,4 +1,4 @@
-// lib/services/auth_service.dart
+
 class UserModel {
   final String id;
   final String name;
@@ -37,9 +37,8 @@ class AuthService {
     ),
   ];
 
-  // Xác thực trực tiếp (không cần await)
   Future<UserModel?> login(String email, String password) async {
-    // 1 chút delay cho cảm giác thật
+  
     await Future.delayed(const Duration(milliseconds: 200));
     try {
       return users.firstWhere(

@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import '../data/movie.dart';
-import '../models/cautrucphim.dart'; // Đảm bảo import đúng file MovieDetailPage
+import '../models/cautrucphim.dart'; 
 
 class SavedPage extends StatefulWidget {
   const SavedPage({super.key});
@@ -44,7 +44,7 @@ class _SavedPageState extends State<SavedPage> {
                         builder: (_) => MovieDetailPage(movie: movie),
                       ),
                     );
-                    // 🔁 Khi quay lại, cập nhật lại danh sách
+                   
                     setState(() {});
                   },
                   child: Column(

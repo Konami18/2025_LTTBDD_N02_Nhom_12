@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import '../data/movie.dart';
-import '../models/cautrucphim.dart'; // màn hình chi tiết phim (bạn đã có)
-
+import '../models/cautrucphim.dart'; 
 class MovieListPage extends StatefulWidget {
   const MovieListPage({super.key});
 
@@ -49,7 +48,7 @@ class _MovieListPageState extends State<MovieListPage> {
       ),
       body: Column(
         children: [
-          // Dropdown lọc thể loại
+          //  lọc thể loại
           Padding(
             padding: const EdgeInsets.all(8.0),
             child: DropdownButton<String>(

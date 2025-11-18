@@ -3,7 +3,7 @@ import '../user/search.dart';
 import '../user/save.dart';
 
 class NavBar extends StatelessWidget implements PreferredSizeWidget {
-  const NavBar({Key? key}) : super(key: key);
+  const NavBar({super.key});
 
   static bool isLoggedIn = false;
 
@@ -46,7 +46,7 @@ class NavBar extends StatelessWidget implements PreferredSizeWidget {
           genreDropdown(context),
           const SizedBox(width: 20),
 
-          // ✅ Nút "Về chúng tôi"
+          
           menuItem(
             "Về chúng tôi",
             () => Navigator.pushNamed(context, '/about'),

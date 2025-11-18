@@ -29,6 +29,7 @@ class _AuthFormState extends State<AuthForm> {
       );
        if (widget.isLogin) {
       Future.delayed(const Duration(milliseconds: 300), () {
+        // ignore: use_build_context_synchronously
         Navigator.pushReplacementNamed(context, '/home');
       });
     }

@@ -12,42 +12,42 @@ class ThemPhim extends StatefulWidget {
   const ThemPhim({super.key});
 
   @override
-  State<ThemPhim> createState() => _ThemPhimState();
+  State<ThemPhim> createState() => ThemPhimState();
 }
 
-class _ThemPhimState extends State<ThemPhim> {
-  final _titleController = TextEditingController();
-  final _descController = TextEditingController();
-  int _selectedYear = DateTime.now().year;
-  String _selectedGenre = 'Hành động';
-  Uint8List? _imageBytes;
-  final ImagePicker _picker = ImagePicker();
+class ThemPhimState extends State<ThemPhim> {
+  final titleController = TextEditingController();
+  final descController = TextEditingController();
+  int selectedYear = DateTime.now().year;
+  String selectedGenre = 'Hành động';
+  Uint8List? imageBytes;
+  final ImagePicker picker = ImagePicker();
 
-  Future<void> _pickImage() async {
-    final XFile? picked = await _picker.pickImage(source: ImageSource.gallery);
+  Future<void> pickImage() async {
+    final XFile? picked = await picker.pickImage(source: ImageSource.gallery);
     if (picked != null) {
       final bytes = await picked.readAsBytes();
-      setState(() => _imageBytes = bytes);
+      setState(() => imageBytes = bytes);
     }
   }
 
-  void _saveMovie() {
-    if (_titleController.text.trim().isEmpty || _imageBytes == null) {
+  void saveMovie() {
+    if (titleController.text.trim().isEmpty || imageBytes == null) {
       ScaffoldMessenger.of(context).showSnackBar(
         const SnackBar(content: Text('Vui lòng nhập đủ thông tin phim')),
       );
       return;
     }
 
-    final posterBase64 = base64Encode(_imageBytes!);
+    final posterBase64 = base64Encode(imageBytes!);
     final newMovie = Movie(
-      title: _titleController.text.trim(),
+      title: titleController.text.trim(),
       posterUrl: posterBase64,
-      description: _descController.text.isEmpty
+      description: descController.text.isEmpty
           ? 'Không có mô tả cho phim này.'
-          : _descController.text,
-      year: _selectedYear.toString(),
-      genre: _selectedGenre,
+          : descController.text,
+      year: selectedYear.toString(),
+      genre: selectedGenre,
       duration: '120 phút',
     );
 
@@ -74,15 +74,15 @@ class _ThemPhimState extends State<ThemPhim> {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.center,
           children: [
-            PosterPicker(imageBytes: _imageBytes, onTap: _pickImage),
+            PosterPicker(imageBytes: imageBytes, onTap: pickImage),
             const SizedBox(height: 30),
-            InputField(_titleController, 'Tên phim'),
+            InputField(titleController, 'Tên phim'),
             const SizedBox(height: 20),
-            InputField(_descController, 'Mô tả phim', maxLines: 3),
+            InputField(descController, 'Mô tả phim', maxLines: 3),
             const SizedBox(height: 20),
-            YearDropdown(selectedYear: _selectedYear, onChanged: (v) => setState(() => _selectedYear = v)),
+            YearDropdown(selectedYear: selectedYear, onChanged: (v) => setState(() => selectedYear = v)),
             const SizedBox(height: 25),
-            GenreDropdown(selectedGenre: _selectedGenre, onChanged: (v) => setState(() => _selectedGenre = v)),
+            GenreDropdown(selectedGenre: selectedGenre, onChanged: (v) => setState(() => selectedGenre = v)),
             const SizedBox(height: 40),
             ElevatedButton(
               style: ElevatedButton.styleFrom(
@@ -90,7 +90,7 @@ class _ThemPhimState extends State<ThemPhim> {
                 padding: const EdgeInsets.symmetric(horizontal: 50, vertical: 16),
                 shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14)),
               ),
-              onPressed: _saveMovie,
+              onPressed: saveMovie,
               child: const Text('LƯU PHIM', style: TextStyle(color: Colors.white, fontWeight: FontWeight.bold)),
             ),
           ],

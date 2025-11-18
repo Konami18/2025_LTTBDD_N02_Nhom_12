@@ -106,7 +106,7 @@ class _DeleteMovieState extends State<DeleteMovie> {
             ElevatedButton.icon(
               onPressed: () {
                 setState(() {
-                  movies.remove(movie); // ✅ Xoá đúng danh sách tổng
+                  movies.remove(movie); 
                 });
                 Navigator.pop(context);
                 ScaffoldMessenger.of(context).showSnackBar(

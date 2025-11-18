@@ -6,10 +6,10 @@ class MovieRow extends StatelessWidget {
   final List<Movie> movies;
 
   const MovieRow({
-    Key? key,
+    super.key,
     required this.title,
     required this.movies,
-  }) : super(key: key);
+  });
 
   @override
   Widget build(BuildContext context) {

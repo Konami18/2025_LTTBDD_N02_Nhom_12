@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import '../widgets/dieuhuong.dart';
-import 'video.dart';           // HeroSection
-import 'danhsachphim.dart';   // MovieRow
-import 'footer.dart';         // FooterSection
-import '../data/movie.dart';         // Danh sách phim
+import 'video.dart';          
+import 'danhsachphim.dart';   
+import 'footer.dart';        
+import '../data/movie.dart';         
 
 
 class Home extends StatelessWidget {
